@@ -1,3 +1,2 @@
 # jamilethcollab
 canguilitos locos 
-proyecto
